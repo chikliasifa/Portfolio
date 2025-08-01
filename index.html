@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaik Chikli Asifa - Full Stack Developer</title>
+    <meta name="description" content="Full Stack Web Developer specializing in React, Angular, Node.js and Android development" />
+    <meta name="author" content="Shaik Chikli Asifa" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span>Asifa</span>
+        </div>
+        
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon" id="themeIcon"></i>
+          </button>
+          <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <span>Menu</span>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle">
+          <i class="fas fa-moon" id="mobileThemeIcon"></i>
+        </button>
+      </div>
+      <ul class="sidebar-menu">
+        <li><a href="#home" class="sidebar-link">Home</a></li>
+        <li><a href="#about" class="sidebar-link">About</a></li>
+        <li><a href="#skills" class="sidebar-link">Skills</a></li>
+        <li><a href="#certificates" class="sidebar-link">Certificates</a></li>
+        <li><a href="#projects" class="sidebar-link">Projects</a></li>
+        <li><a href="#contact" class="sidebar-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Home Section -->
+      <section id="home" class="section home-section">
+        <div class="home-background"></div>
+        <div class="container">
+          <div class="home-content">
+            <div class="home-text">
+              <h1 class="home-name">Shaik Chikli Asifa</h1>
+              <div class="home-designation">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+              </div>
+              <p class="home-intro">
+                I build real-world web Applications. Passionate about problem-solving and modern technologies.
+              </p>
+              <div class="home-buttons">
+                <a href="./Shaik_Asifa's_Resume.pdf.pdf" target="_blank" class="btn btn-primary">
+                  <i class="fas fa-eye"></i>
+                  View Resume
+                </a>
+                <a href="./Shaik_Asifa's_Resume.pdf.pdf" download class="btn btn-secondary">
+                  <i class="fas fa-download"></i>
+                  Download Resume
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p class="about-description fade-in">
+                I'm a passionate Full Stack Developer with expertise in modern web technologies. 
+                I specialize in creating robust, scalable applications that solve real-world problems. My experience spans 
+                across frontend frameworks like React, backend technologies including Node.js and Express, 
+                and mobile development with Android and Kotlin.
+              </p>
+              <p class="about-description fade-in">
+                I have a strong interest in API integrations, building full-stack applications, and developed basic  Android 
+                project. I'm always eager to learn new technologies and tackle challenging problems.
+              </p>
+            </div>
+            
+            <div class="education-timeline fade-in">
+              <h3>Education</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <h4>Bachelor's Degree</h4>
+                    <p>Computer Science Engineering</p>
+                    <span class="timeline-date">2022-2026</span>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <h4>Intermediate</h4>
+                    <p>Mathematics & Physics & Chemistry</p>
+                    <span class="timeline-date">2020-2022</span>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <h4>SSC</h4>
+                    <p>Secondary School Certificate</p>
+                    <span class="timeline-date">2020</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-content">
+            <div class="technical-skills">
+              <h3>Technical Skills</h3>
+              <div class="skill-item">
+                <span class="skill-name">HTML & CSS</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">React</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Angular</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Node.js</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Express</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">MongoDB</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="65"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">SQL</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="75"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="professional-skills">
+              <h3>Professional Skills</h3>
+              <div class="skill-item">
+                <span class="skill-name">Communication</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Teamwork</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Time Management</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Leadership</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates Section -->
+      <section id="certificates" class="section certificates-section">
+        <div class="container">
+          <h2 class="section-title">Certificates</h2>
+          <div class="certificates-grid">
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3>HTML, CSS & JavaScript</h3>
+              <p class="certificate-platform">Infosys Springboard</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('html-css-js')">
+                View Certificate
+              </button>
+            </div>
+            
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fab fa-angular"></i>
+              </div>
+              <h3>Angular Development</h3>
+              <p class="certificate-platform">Infosys Springboard</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('angular')">
+                View Certificate
+              </button>
+            </div>
+            
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fas fa-server"></i>
+              </div>
+              <h3>Backend Development</h3>
+              <p class="certificate-platform">Infosys Springboard</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('backend')">
+                View Certificate
+              </button>
+            </div>
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fab fa-python"></i>
+              </div>
+              <h3>Python</h3>
+              <p class="certificate-platform">InfosysSpringBoard</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('python')">
+                View Certificate
+              </button>
+            </div>
+
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fab fa-python"></i>
+              </div>
+              <h3>Data_Analytics</h3>
+              <p class="certificate-platform">NPTEL</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('data-analytics')">
+                View Certificate
+              </button>
+            </div>
+
+            <div class="certificate-card">
+              <div class="certificate-icon">
+                <i class="fab fa-python"></i>
+              </div>
+              <h3>The Joy Of Computing  Using Python</h3>
+              <p class="certificate-platform">NPTEL</p>
+              <button class="btn btn-outline certificate-btn" onclick="viewCertificate('python-nptel')">
+                View Certificate
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=400&h=250&fit=crop" alt="Awareness Website" loading="lazy">
+              </div>
+              <div class="project-content">
+                <h3>Awareness Website for Sachivalayam</h3>
+                <div class="project-tech">
+                  <span class="tech-tag">Angular</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <p class="project-description">
+                  Awareness web app for services provided by Sachivalayam, helping citizens understand available government services.
+                </p>
+                <div class="project-buttons">
+                  <a href="#" class="btn btn-primary">Live Demo</a>
+                  <a href="#" class="btn btn-outline">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=250&fit=crop" alt="Library Management System" loading="lazy">
+              </div>
+              <div class="project-content">
+                <h3>Library Management System</h3>
+                <div class="project-tech">
+                  <span class="tech-tag">ReactJS</span>
+                  <span class="tech-tag">Oracle</span>
+                </div>
+                <p class="project-description">
+                  CRUD system for book and user management with comprehensive library operations and database integration.
+                </p>
+                <div class="project-buttons">
+                  <a href="#" class="btn btn-primary">Live Demo</a>
+                  <a href="#" class="btn btn-outline">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop" alt="Doctor Appointment App" loading="lazy">
+              </div>
+              <div class="project-content">
+                <h3>Doctor Appointment App</h3>
+                <div class="project-tech">
+                  <span class="tech-tag">Android</span>
+                  <span class="tech-tag">Kotlin</span>
+                  <span class="tech-tag">Firebase</span>
+                </div>
+                <p class="project-description">
+                  Schedule appointments with real-time Firebase backend, featuring user authentication and appointment management.
+                </p>
+                <div class="project-buttons">
+                  <a href="#" class="btn btn-primary">Live Demo</a>
+                  <a href="#" class="btn btn-outline">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <h2 class="section-title">Contact Me</h2>
+          <div class="contact-content">
+            <form class="contact-form fade-in" id="contactForm">
+              <div class="form-group">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-loading">
+                  <i class="fas fa-spinner fa-spin"></i>
+                  Sending...
+                </span>
+              </button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+              <i class="fas fa-check-circle"></i>
+              <p>Thank you! Your message has been sent successfully.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/shaik-chikli-asifa-176a61355/" target="_blank" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/chikliasifa" target="_blank" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:shaikasifa779@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+          <p class="footer-copyright">
+            © 2024 Shaik Chikli Asifa. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Certificate Modal -->
+    <div class="modal" id="certificateModal">
+      <div class="modal-content">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <iframe id="certificateFrame" src="" frameborder="0"></iframe>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
